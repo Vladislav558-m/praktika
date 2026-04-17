@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои заказы - Личный кабинет</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/cabinet.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area"><div class="logo">ЖБИ</div><div class="company-name"><h1>ООО «ТехноСтрой»</h1><p>Завод ЖБИ №172</p></div></div>
+            <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+        </div>
+    </header>
+
+    <div class="container cabinet-wrapper">
+        <aside class="cabinet-sidebar">
+            <div class="cabinet-sidebar-header"><div style="font-size:40px;">👤</div><div class="user-name">Иван Иванов</div><div class="user-company">ООО «СтройИнвест»</div></div>
+            <ul class="cabinet-menu">
+                <li><a href="index.html">🏠 Главная</a></li>
+                <li class="active"><a href="orders.html">📦 Мои заказы</a></li>
+                <li><a href="profile.html">👤 Мои данные</a></li>
+                <li><a href="documents.html">📄 Документы</a></li>
+                <li><a href="claims.html">⚠️ Подача рекламаций</a></li>
+                <li><a href="messages.html">💬 Сообщения</a></li>
+                <li><a href="login.html">🚪 Выйти</a></li>
+            </ul>
+        </aside>
+
+        <main class="cabinet-content">
+            <h1 class="cabinet-title">Мои заказы</h1>
+
+            <h2 style="margin: 20px 0 15px;">Активные заказы</h2>
+            <table class="orders-table">
+                <thead><tr><th>№ заказа</th><th>Состав заказа</th><th>Кол-во</th><th>Сумма</th><th>Статус</th><th>Документ</th><th></th></tr></thead>
+                <tbody>
+                    <tr><td>ЗАЗ-001234</td><td>Плиты ПК 60.15-8</td><td>12 шт</td><td>150 000 ₽</td><td><span class="status status-production">В производстве</span></td><td><a href="#">📄 Счёт</a></td><td><a href="order-detail.html">Детали</a></td></tr>
+                    <tr><td>ЗАЗ-001235</td><td>Кольца КС-20-9</td><td>6 шт</td><td>31 200 ₽</td><td><span class="status status-payment">Счёт выставлен</span></td><td><a href="#">📄 Счёт</a></td><td><a href="order-detail.html">Детали</a></td></tr>
+                    <tr><td>ЗАЗ-001236</td><td>ФБС 24.4.6</td><td>20 шт</td><td>96 000 ₽</td><td><span class="status status-ready">Готов к отгрузке</span></td><td><a href="#">📄 Договор</a></td><td><a href="order-detail.html">Детали</a></td></tr>
+                    <tr><td>ЗАЗ-001237</td><td>Сваи С 100.30-6</td><td>15 шт</td><td>130 500 ₽</td><td><span class="status status-production">В производстве</span></td><td><a href="#">📄 Счёт</a></td><td><a href="order-detail.html">Детали</a></td></tr>
+                </tbody>
+            </table>
+
+            <h2 style="margin: 30px 0 15px;">Завершённые заказы</h2>
+            <table class="orders-table">
+                <thead><tr><th>№ заказа</th><th>Состав заказа</th><th>Кол-во</th><th>Сумма</th><th>Статус</th><th>Документ</th><th></th></tr></thead>
+                <tbody>
+                    <tr><td>ЗАЗ-001230</td><td>Плиты ПК 63.15-8</td><td>8 шт</td><td>110 400 ₽</td><td><span class="status status-completed">Завершён</span></td><td><a href="#">📄 Акт</a></td><td><a href="order-detail.html">Детали</a></td></tr>
+                    <tr><td>ЗАЗ-001231</td><td>Кольца КС-15-9</td><td>10 шт</td><td>39 000 ₽</td><td><span class="status status-completed">Завершён</span></td><td><a href="#">📄 Акт</a></td><td><a href="order-detail.html">Детали</a></td></tr>
+                    <tr><td>ЗАЗ-001232</td><td>ФБС 12.4.6 + ПБ 25-4</td><td>25 шт + 30 шт</td><td>120 500 ₽</td><td><span class="status status-completed">Завершён</span></td><td><a href="#">📄 Акт</a></td><td><a href="order-detail.html">Детали</a></td></tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <footer class="footer"><div class="container footer-grid"><div><h4>ООО «ТехноСтрой»</h4><p>ЖБИ от производителя с 1998 года.</p></div><div><h4>Контакты</h4><p>+7 (495) 123-45-67<br>info@tehnostroy.ru</p></div><div><h4>Разделы</h4><p><a href="../price.html">Прайс-лист</a><br><a href="../catalog.html">Каталог</a></p></div></div><div class="container copyright">© 2026 ООО «ТехноСтрой»</div></footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - ТехноСтрой</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/cabinet.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area">
+                <div class="logo">ЖБИ</div>
+                <div class="company-name">
+                    <h1>ООО «ТехноСтрой»</h1>
+                    <p>Завод железобетонных изделий №172</p>
+                </div>
+            </div>
+            <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+        </div>
+    </header>
+
+    <div class="container cabinet-wrapper">
+        <aside class="cabinet-sidebar">
+            <div class="cabinet-sidebar-header">
+                <div style="font-size: 40px;">👤</div>
+                <div class="user-name">Иван Иванов</div>
+                <div class="user-company">ООО «СтройИнвест»</div>
+            </div>
+            <ul class="cabinet-menu">
+                <li class="active"><a href="index.html">🏠 Главная</a></li>
+                <li><a href="orders.html">📦 Мои заказы</a></li>
+                <li><a href="profile.html">👤 Мои данные</a></li>
+                <li><a href="documents.html">📄 Документы</a></li>
+                <li><a href="claims.html">⚠️ Подача рекламаций</a></li>
+                <li><a href="messages.html">💬 Сообщения</a></li>
+                <li><a href="login.html">🚪 Выйти</a></li>
+            </ul>
+        </aside>
+
+        <main class="cabinet-content">
+            <h1 class="cabinet-title">Добро пожаловать, Иван Иванович!</h1>
+
+            <div class="manager-card">
+                <div class="manager-photo">👨‍💼</div>
+                <div class="manager-info">
+                    <h4>Ваш персональный менеджер</h4>
+                    <p><strong>Алексей Смирнов</strong></p>
+                    <p>📞 +7 (495) 123-45-67 доб. 101</p>
+                    <p>📧 a.smirnov@tehnostroy.ru</p>
+                    <button class="btn" style="margin-top: 10px;" onclick="sendManagerMessage()">✉️ Написать сообщение</button>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Активных заказов</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">Завершённых заказов</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Новых уведомлений</div>
+                </div>
+            </div>
+
+            <h2 style="margin: 25px 0 15px;">Последние заказы</h2>
+            <table class="orders-table">
+                <thead>
+                    <tr><th>№ заказа</th><th>Состав</th><th>Сумма</th><th>Статус</th><th></th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>ЗАЗ-001234</td><td>Плиты ПК 60.15-8 (12 шт)</td><td>150 000 ₽</td><td><span class="status status-production">В производстве</span></td><td><a href="order-detail.html">Детали</a></td></tr>
+                    <tr><td>ЗАЗ-001235</td><td>Кольца КС-20-9 (6 шт)</td><td>31 200 ₽</td><td><span class="status status-payment">Счёт выставлен</span></td><td><a href="order-detail.html">Детали</a></td></tr>
+                    <tr><td>ЗАЗ-001236</td><td>ФБС 24.4.6 (20 шт)</td><td>96 000 ₽</td><td><span class="status status-ready">Готов к отгрузке</span></td><td><a href="order-detail.html">Детали</a></td></tr>
+                </tbody>
+            </table>
+            <div style="margin-top: 15px;"><a href="orders.html" class="btn btn-outline">Все заказы →</a></div>
+
+            <h2 style="margin: 30px 0 15px;">Уведомления</h2>
+            <div class="notification-item notification-new">
+                <span>📢 Заказ №ЗАЗ-001236 готов к отгрузке</span>
+                <span style="color:#4a5568;">Сегодня, 10:30</span>
+            </div>
+            <div class="notification-item">
+                <span>✅ Заказ №ЗАЗ-001233 доставлен на объект</span>
+                <span style="color:#4a5568;">Вчера, 14:20</span>
+            </div>
+            <div class="notification-item">
+                <span>📄 Загружен новый документ: Паспорт качества на плиты ПК</span>
+                <span style="color:#4a5568;">02.04.2026</span>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><h4>ООО «ТехноСтрой»</h4><p>ЖБИ от производителя с 1998 года.</p></div>
+            <div><h4>Контакты</h4><p>+7 (495) 123-45-67<br>info@tehnostroy.ru<br>г. Ликино-Дулево, ул. Заводская, 1</p></div>
+            <div><h4>Разделы</h4><p><a href="../price.html">Прайс-лист</a><br><a href="../catalog.html">Каталог</a><br><a href="../jobs.html">Вакансии</a></p></div>
+        </div>
+        <div class="container copyright">© 2026 ООО «ТехноСтрой». Все права защищены.</div>
+    </footer>
+    <script src="js/cabinet.js"></script>
+</body>
+</html>

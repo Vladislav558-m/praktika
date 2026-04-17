@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Документы - Личный кабинет</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/cabinet.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area"><div class="logo">ЖБИ</div><div class="company-name"><h1>ООО «ТехноСтрой»</h1><p>Завод ЖБИ №172</p></div></div>
+            <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+        </div>
+    </header>
+
+    <div class="container cabinet-wrapper">
+        <aside class="cabinet-sidebar">
+            <div class="cabinet-sidebar-header"><div style="font-size:40px;">👤</div><div class="user-name">Иван Иванов</div><div class="user-company">ООО «СтройИнвест»</div></div>
+            <ul class="cabinet-menu">
+                <li><a href="index.html">🏠 Главная</a></li>
+                <li><a href="orders.html">📦 Мои заказы</a></li>
+                <li><a href="profile.html">👤 Мои данные</a></li>
+                <li class="active"><a href="documents.html">📄 Документы</a></li>
+                <li><a href="claims.html">⚠️ Подача рекламаций</a></li>
+                <li><a href="messages.html">💬 Сообщения</a></li>
+                <li><a href="login.html">🚪 Выйти</a></li>
+            </ul>
+        </aside>
+
+        <main class="cabinet-content">
+            <h1 class="cabinet-title">Документы</h1>
+            
+            <div class="card" style="margin-bottom: 30px;">
+                <h3>📤 Загрузить свой документ</h3>
+                <p>Отправьте документ менеджеру на проверку (доверенность, реквизиты и т.д.)</p>
+                <div style="display: flex; gap: 15px; align-items: center; flex-wrap: wrap;">
+                    <input type="file" id="doc-upload" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+                    <button class="btn" onclick="uploadDocument()">Загрузить</button>
+                </div>
+            </div>
+            
+            <div id="documents-list"></div>
+        </main>
+    </div>
+
+    <footer class="footer"><div class="container footer-grid"><div><h4>ООО «ТехноСтрой»</h4><p>ЖБИ от производителя с 1998 года.</p></div><div><h4>Контакты</h4><p>+7 (495) 123-45-67<br>info@tehnostroy.ru</p></div></div><div class="container copyright">© 2026 ООО «ТехноСтрой»</div></footer>
+
+    <script src="js/cabinet.js"></script>
+    <script>loadDocuments();</script>
+</body>
+</html>

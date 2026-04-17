@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вакансии - ООО «ТехноСтрой»</title>
+    <meta name="description" content="Работа на заводе ЖБИ: вакансии формовщика, арматурщика, инженера-технолога, менеджера по продажам.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .vacancy-list { display: flex; flex-direction: column; gap: 20px; margin-top: 30px; }
+        .vacancy-item { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .vacancy-title { font-size: 1.3rem; color: #0b2b44; margin-bottom: 5px; }
+        .vacancy-salary { color: #e0a800; font-weight: bold; font-size: 1.2rem; margin: 10px 0; }
+        .vacancy-info { display: flex; flex-wrap: wrap; gap: 20px; margin: 15px 0; color: #4a5568; }
+        .vacancy-desc { margin: 15px 0; }
+        .vacancy-desc ul { margin-left: 20px; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area">
+                <div class="logo">ЖБИ</div>
+                <div class="company-name">
+                    <h1>ООО «ТехноСтрой»</h1>
+                    <p>Завод железобетонных изделий №172</p>
+                </div>
+            </div>
+            <div class="mobile-controls">
+                <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+                <a href="#" class="lk-btn" onclick="openModal(); return false;">👤 Личный кабинет</a>
+                <button class="burger" id="burgerBtn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="price.html">Прайс-лист</a></li>
+                <li><a href="catalog.html">Каталог товаров</a></li>
+                <li><a href="about.html">О фирме</a></li>
+                <li><a href="office.html">Офис</a></li>
+                <li><a href="partners.html">Партнёры</a></li>
+                <li><a href="jobs.html">Вакансии</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">Вакансии завода ЖБИ</h1>
+
+        <div class="card">
+            <p>Присоединяйтесь к команде ООО «ТехноСтрой»! Мы предлагаем стабильную заработную плату, официальное трудоустройство, полный социальный пакет и комфортные условия труда на современном производстве.</p>
+        </div>
+
+        <div class="vacancy-list">
+            <div class="vacancy-item">
+                <h2 class="vacancy-title">🧱 Формовщик железобетонных изделий</h2>
+                <div class="vacancy-salary">от 65 000 до 85 000 ₽ на руки</div>
+                <div class="vacancy-info">
+                    <span>📍 г. Ликино-Дулево</span>
+                    <span>🕒 Полный день</span>
+                    <span>📅 Опыт от 1 года</span>
+                </div>
+                <div class="vacancy-desc">
+                    <strong>Обязанности:</strong>
+                    <ul><li>Формовка ЖБИ-изделий (плиты, блоки, кольца)</li><li>Работа на вибростолах и бетоноукладчиках</li><li>Контроль качества готовых изделий</li></ul>
+                </div>
+                <a href="#application-form" class="btn">Откликнуться</a>
+            </div>
+
+            <div class="vacancy-item">
+                <h2 class="vacancy-title">🔩 Арматурщик</h2>
+                <div class="vacancy-salary">от 70 000 до 90 000 ₽ на руки</div>
+                <div class="vacancy-info">
+                    <span>📍 г. Ликино-Дулево</span>
+                    <span>🕒 Полный день</span>
+                    <span>📅 Опыт от 2 лет</span>
+                </div>
+                <div class="vacancy-desc">
+                    <strong>Обязанности:</strong>
+                    <ul><li>Изготовление арматурных каркасов и сеток</li><li>Резка, гибка, сварка арматуры</li></ul>
+                </div>
+                <a href="#application-form" class="btn">Откликнуться</a>
+            </div>
+
+            <div class="vacancy-item">
+                <h2 class="vacancy-title">📐 Инженер-технолог (ЖБИ)</h2>
+                <div class="vacancy-salary">от 80 000 до 110 000 ₽ на руки</div>
+                <div class="vacancy-info">
+                    <span>📍 г. Ликино-Дулево</span>
+                    <span>🕒 Полный день</span>
+                    <span>📅 Опыт от 3 лет</span>
+                </div>
+                <div class="vacancy-desc">
+                    <strong>Обязанности:</strong>
+                    <ul><li>Разработка и контроль технологических процессов</li><li>Работа с нормативной документацией (ГОСТ, ТУ)</li></ul>
+                </div>
+                <a href="#application-form" class="btn">Откликнуться</a>
+            </div>
+
+            <div class="vacancy-item">
+                <h2 class="vacancy-title">📦 Менеджер по продажам (ЖБИ)</h2>
+                <div class="vacancy-salary">от 50 000 ₽ + % (до 150 000 ₽)</div>
+                <div class="vacancy-info">
+                    <span>📍 г. Ликино-Дулево / удалённо</span>
+                    <span>🕒 Гибкий график</span>
+                    <span>📅 Опыт от 1 года</span>
+                </div>
+                <a href="#application-form" class="btn">Откликнуться</a>
+            </div>
+
+            <div class="vacancy-item">
+                <h2 class="vacancy-title">🏗️ Мастер производственного участка</h2>
+                <div class="vacancy-salary">от 60 000 до 80 000 ₽ на руки</div>
+                <div class="vacancy-info">
+                    <span>📍 г. Ликино-Дулево</span>
+                    <span>🕒 Полный день</span>
+                    <span>📅 Опыт от 2 лет</span>
+                </div>
+                <a href="#application-form" class="btn">Откликнуться</a>
+            </div>
+        </div>
+
+        <div id="application-form" class="card" style="margin-top: 40px;">
+            <h2>📝 Откликнуться на вакансию</h2>
+            <form>
+                <div class="form-group"><input type="text" placeholder="Ваше ФИО" required></div>
+                <div class="form-group"><input type="tel" placeholder="Телефон" required></div>
+                <div class="form-group"><input type="email" placeholder="E-mail"></div>
+                <div class="form-group">
+                    <select>
+                        <option>Формовщик ЖБИ</option>
+                        <option>Арматурщик</option>
+                        <option>Инженер-технолог</option>
+                        <option>Менеджер по продажам</option>
+                        <option>Мастер участка</option>
+                    </select>
+                </div>
+                <div class="form-group"><textarea rows="4" placeholder="Кратко о себе..."></textarea></div>
+                <button type="submit" class="btn">Отправить резюме</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><h4>ООО «ТехноСтрой»</h4><p>ЖБИ от производителя с 1998 года.</p></div>
+            <div><h4>Контакты</h4><p>+7 (495) 123-45-67<br>info@tehnostroy.ru</p></div>
+            <div><h4>Разделы</h4><p><a href="price.html">Прайс-лист</a><br><a href="catalog.html">Каталог</a></p></div>
+        </div>
+        <div class="container copyright">© 2026 ООО «ТехноСтрой».</div>
+    </footer>
+
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Личный кабинет</h3>
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-tabs">
+                    <button class="modal-tab active" onclick="switchTab('login')">Вход</button>
+                    <button class="modal-tab" onclick="switchTab('register')">Регистрация</button>
+                </div>
+                <div id="loginPane" class="modal-tab-pane active">
+                    <form>
+                        <div class="form-group"><input type="email" placeholder="E-mail" required></div>
+                        <div class="form-group"><input type="password" placeholder="Пароль" required></div>
+                        <button type="submit" class="btn" style="width:100%;">Войти</button>
+                    </form>
+                </div>
+                <div id="registerPane" class="modal-tab-pane">
+                    <form>
+                        <div class="form-group"><input type="email" placeholder="E-mail" required></div>
+                        <div class="form-group"><input type="password" placeholder="Пароль" required></div>
+                        <div class="form-group"><input type="tel" placeholder="Телефон" required></div>
+                        <button type="submit" class="btn" style="width:100%;">Зарегистрироваться</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.querySelector('.nav');
+        const overlay = document.querySelector('.overlay');
+
+        function toggleMenu() {
+            burger.classList.toggle('active');
+            nav.classList.toggle('open');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = nav.classList.contains('open') ? 'hidden' : '';
+        }
+
+        function closeMenu() {
+            burger.classList.remove('active');
+            nav.classList.remove('open');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        if (burger) burger.addEventListener('click', toggleMenu);
+        if (overlay) overlay.addEventListener('click', closeMenu);
+        document.querySelectorAll('.nav-menu a').forEach(link => link.addEventListener('click', closeMenu));
+
+        function openModal() { document.getElementById('authModal').style.display = 'flex'; }
+        function closeModal() { document.getElementById('authModal').style.display = 'none'; }
+        function switchTab(tab) {
+            const login = document.getElementById('loginPane');
+            const register = document.getElementById('registerPane');
+            const tabs = document.querySelectorAll('.modal-tab');
+            if (tab === 'login') {
+                login.classList.add('active');
+                register.classList.remove('active');
+                tabs[0].classList.add('active');
+                tabs[1].classList.remove('active');
+            } else {
+                login.classList.remove('active');
+                register.classList.add('active');
+                tabs[0].classList.remove('active');
+                tabs[1].classList.add('active');
+            }
+        }
+        window.onclick = function(event) { if (event.target === document.getElementById('authModal')) closeModal(); }
+    </script>
+</body>
+</html>

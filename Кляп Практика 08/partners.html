@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Партнёры - ООО «ТехноСтрой»</title>
+    <meta name="description" content="Наши партнёры: строительные компании, поставщики сырья, проектные организации.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .partners-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 30px; margin-top: 30px; }
+        .partner-card { background: white; border-radius: 12px; padding: 25px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05); transition: transform 0.2s; }
+        .partner-card:hover { transform: translateY(-5px); }
+        .partner-logo { width: 100px; height: 100px; background: #e2e8f0; border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; font-size: 40px; }
+    </style>
+</head>
+<body>
+    <!-- Затемнение для бургер-меню -->
+    <div class="overlay"></div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area">
+                <div class="logo">ЖБИ</div>
+                <div class="company-name">
+                    <h1>ООО «ТехноСтрой»</h1>
+                    <p>Завод железобетонных изделий №172</p>
+                </div>
+            </div>
+            <div class="mobile-controls">
+                <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+                <a href="#" class="lk-btn" onclick="openModal(); return false;">👤 Личный кабинет</a>
+                <button class="burger" id="burgerBtn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="price.html">Прайс-лист</a></li>
+                <li><a href="catalog.html">Каталог товаров</a></li>
+                <li><a href="about.html">О фирме</a></li>
+                <li><a href="office.html">Офис</a></li>
+                <li><a href="partners.html">Партнёры</a></li>
+                <li><a href="jobs.html">Вакансии</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">Наши партнёры</h1>
+
+        <div class="card">
+            <p>Мы сотрудничаем с ведущими строительными компаниями, проектными институтами и поставщиками сырья. Благодаря надёжным партнёрским связям мы гарантируем стабильное качество продукции и соблюдение сроков поставки.</p>
+        </div>
+
+        <div class="partners-grid">
+            <div class="partner-card">
+                <div class="partner-logo">🏗️</div>
+                <h3>ГК «СтройИнвест»</h3>
+                <p>Крупный застройщик жилых комплексов в Московской области</p>
+                <small>с 2018 года</small>
+            </div>
+            <div class="partner-card">
+                <div class="partner-logo">🏭</div>
+                <h3>ООО «ЦементТрейд»</h3>
+                <p>Поставщик цемента и инертных материалов</p>
+                <small>с 2015 года</small>
+            </div>
+            <div class="partner-card">
+                <div class="partner-logo">📐</div>
+                <h3>АО «ПроектИнжстрой»</h3>
+                <p>Проектный институт, разработка КЖ и КМ</p>
+                <small>с 2010 года</small>
+            </div>
+            <div class="partner-card">
+                <div class="partner-logo">🛣️</div>
+                <h3>ООО «АвтодорСтрой»</h3>
+                <p>Строительство автомобильных дорог и мостов</p>
+                <small>с 2019 года</small>
+            </div>
+            <div class="partner-card">
+                <div class="partner-logo">🔩</div>
+                <h3>ООО «МеталлСнаб»</h3>
+                <p>Поставщик арматуры А500С, сетки, закладных деталей</p>
+                <small>с 2016 года</small>
+            </div>
+            <div class="partner-card">
+                <div class="partner-logo">🏠</div>
+                <h3>ЖСК «Дулево-Строй»</h3>
+                <p>Застройщик индивидуального жилья</p>
+                <small>с 2020 года</small>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 30px;">
+            <h2>🤝 Стать партнёром</h2>
+            <p>Если вы хотите стать нашим партнёром — поставщиком сырья, подрядной организацией или застройщиком — заполните форму ниже. Наш менеджер свяжется с вами для обсуждения условий сотрудничества.</p>
+            <div style="margin-top: 20px;">
+                <form>
+                    <div class="form-group"><input type="text" placeholder="Название организации"></div>
+                    <div class="form-group"><input type="text" placeholder="Ваше имя"></div>
+                    <div class="form-group"><input type="tel" placeholder="Телефон"></div>
+                    <div class="form-group"><input type="email" placeholder="E-mail"></div>
+                    <div class="form-group"><textarea rows="3" placeholder="Направление сотрудничества..."></textarea></div>
+                    <button type="submit" class="btn">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><h4>ООО «ТехноСтрой»</h4><p>ЖБИ от производителя с 1998 года.</p></div>
+            <div><h4>Контакты</h4><p>+7 (495) 123-45-67<br>info@tehnostroy.ru<br>г. Ликино-Дулево, ул. Заводская, 1</p></div>
+            <div><h4>Разделы</h4><p><a href="price.html">Прайс-лист</a><br><a href="catalog.html">Каталог</a><br><a href="jobs.html">Вакансии</a></p></div>
+        </div>
+        <div class="container copyright">© 2026 ООО «ТехноСтрой». Все права защищены.</div>
+    </footer>
+
+    <!-- Модальное окно для входа/регистрации -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Личный кабинет</h3>
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-tabs">
+                    <button class="modal-tab active" onclick="switchTab('login')">Вход</button>
+                    <button class="modal-tab" onclick="switchTab('register')">Регистрация</button>
+                </div>
+                <div id="loginPane" class="modal-tab-pane active">
+                    <form action="cabinet/index.html">
+                        <div class="form-group"><label>E-mail</label><input type="email" placeholder="example@mail.ru" required></div>
+                        <div class="form-group"><label>Пароль</label><input type="password" placeholder="••••••••" required></div>
+                        <div style="margin-bottom: 20px;"><a href="#" style="color:#e0a800;">Забыли пароль?</a></div>
+                        <button type="submit" class="btn" style="width:100%;">Войти</button>
+                    </form>
+                    <div style="margin-top: 20px; padding: 15px; background:#e0f0ff; border-radius:8px; font-size:0.85rem;">
+                        🔐 После входа вам станут доступны: отслеживание заказов, документы, подача рекламаций и связь с менеджером.
+                    </div>
+                </div>
+                <div id="registerPane" class="modal-tab-pane">
+                    <form action="cabinet/index.html">
+                        <div class="form-group"><label>Тип аккаунта</label><select><option>Физическое лицо (частный застройщик)</option><option>Юридическое лицо (строительная организация)</option></select></div>
+                        <div class="form-group"><label>E-mail</label><input type="email" placeholder="example@mail.ru" required></div>
+                        <div class="form-group"><label>Пароль</label><input type="password" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Подтверждение пароля</label><input type="password" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Контактный телефон</label><input type="tel" placeholder="+7 (___) ___-__-__" required></div>
+                        <div class="form-group"><label>Контактное лицо (ФИО)</label><input type="text" placeholder="Иванов Иван Иванович"></div>
+                        <div class="form-group"><label><input type="checkbox" required> Я согласен на обработку персональных данных</label></div>
+                        <button type="submit" class="btn" style="width:100%;">Зарегистрироваться</button>
+                    </form>
+                    <div style="margin-top: 20px; padding: 15px; background:#e0f0ff; border-radius:8px; font-size:0.85rem;">
+                        📝 После регистрации на указанный e-mail придёт письмо с подтверждением.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Бургер-меню
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.querySelector('.nav');
+        const overlay = document.querySelector('.overlay');
+
+        function toggleMenu() {
+            burger.classList.toggle('active');
+            nav.classList.toggle('open');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = nav.classList.contains('open') ? 'hidden' : '';
+        }
+
+        function closeMenu() {
+            burger.classList.remove('active');
+            nav.classList.remove('open');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        if (burger) {
+            burger.addEventListener('click', toggleMenu);
+        }
+
+        if (overlay) {
+            overlay.addEventListener('click', closeMenu);
+        }
+
+        // Закрываем меню при клике на любую ссылку в меню
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // Функции для модального окна
+        function openModal() {
+            document.getElementById('authModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('authModal').style.display = 'none';
+        }
+
+        function switchTab(tab) {
+            const loginPane = document.getElementById('loginPane');
+            const registerPane = document.getElementById('registerPane');
+            const tabs = document.querySelectorAll('.modal-tab');
+            if (tab === 'login') {
+                loginPane.classList.add('active');
+                registerPane.classList.remove('active');
+                tabs[0].classList.add('active');
+                tabs[1].classList.remove('active');
+            } else {
+                loginPane.classList.remove('active');
+                registerPane.classList.add('active');
+                tabs[0].classList.remove('active');
+                tabs[1].classList.add('active');
+            }
+        }
+
+        // Закрытие модалки при клике вне её
+        window.onclick = function(event) {
+            const modal = document.getElementById('authModal');
+            if (event.target === modal) closeModal();
+        }
+    </script>
+</body>
+</html>

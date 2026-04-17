@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Детали заказа - Личный кабинет</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/cabinet.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area"><div class="logo">ЖБИ</div><div class="company-name"><h1>ООО «ТехноСтрой»</h1><p>Завод ЖБИ №172</p></div></div>
+            <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+        </div>
+    </header>
+
+    <div class="container cabinet-wrapper">
+        <aside class="cabinet-sidebar">
+            <div class="cabinet-sidebar-header"><div style="font-size:40px;">👤</div><div class="user-name">Иван Иванов</div><div class="user-company">ООО «СтройИнвест»</div></div>
+            <ul class="cabinet-menu">
+                <li><a href="index.html">🏠 Главная</a></li>
+                <li><a href="orders.html">📦 Мои заказы</a></li>
+                <li><a href="profile.html">👤 Мои данные</a></li>
+                <li><a href="documents.html">📄 Документы</a></li>
+                <li><a href="claims.html">⚠️ Подача рекламаций</a></li>
+                <li><a href="messages.html">💬 Сообщения</a></li>
+                <li><a href="login.html">🚪 Выйти</a></li>
+            </ul>
+        </aside>
+
+        <main class="cabinet-content">
+            <h1 class="cabinet-title">Детали заказа №ЗАЗ-001234</h1>
+
+            <table class="orders-table" style="margin-bottom: 30px;">
+                <thead><tr><th>Фото</th><th>Наименование</th><th>Маркировка</th><th>Кол-во</th><th>Цена</th><th>Сумма</th></tr></thead>
+                <tbody>
+                    <tr><td>🏗️</td><td>Плита перекрытия пустотная</td><td>ПК 60.15-8</td><td>12 шт</td><td>12 500 ₽</td><td>150 000 ₽</td></tr>
+                </tbody>
+            </table>
+
+            <div class="card">
+                <h3>Информация о заказе</h3>
+                <div class="form-row">
+                    <div><strong>Общее количество:</strong> 12 шт</div>
+                    <div><strong>Общая стоимость:</strong> 150 000 ₽</div>
+                    <div><strong>Сумма скидки:</strong> 0 ₽</div>
+                    <div><strong>Итого без доставки:</strong> 150 000 ₽</div>
+                    <div><strong>Стоимость доставки:</strong> 5 000 ₽</div>
+                    <div><strong>Итого с доставкой:</strong> 155 000 ₽</div>
+                    <div><strong>Статус заказа:</strong> <span class="status status-production">В производстве</span></div>
+                </div>
+                <button class="btn btn-outline" onclick="if(confirm('Отменить заказ?')) alert('Заявка на отмену отправлена менеджеру')">Отменить заказ</button>
+            </div>
+
+            <div class="card" style="margin-top: 20px;">
+                <h3>Условия доставки</h3>
+                <p><strong>Способ доставки:</strong> Доставка автотранспортом завода</p>
+                <p><strong>Адрес склада отгрузки:</strong> г. Ликино-Дулево, ул. Заводская, д. 1</p>
+                <p><strong>Адрес доставки:</strong> Московская обл., г. Орехово-Зуево, ул. Строителей, 5</p>
+                <p><strong>Планируемая дата отгрузки:</strong> 25.04.2026</p>
+                <p><strong>Контакт по логистике:</strong> +7 (495) 123-45-67 доб. 105</p>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer"><div class="container footer-grid

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог ЖБИ - ООО «ТехноСтрой»</title>
+    <meta name="description" content="Фотографии и характеристики железобетонных изделий: плиты, блоки, сваи, кольца.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .product-card h3 {
+            padding: 15px 15px 5px;
+            color: #0b2b44;
+        }
+        .product-card p {
+            padding: 0 15px;
+            color: #4a5568;
+        }
+        .product-card .price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #e0a800;
+            margin: 10px 0;
+        }
+        .product-card .btn {
+            margin: 0 15px 15px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area">
+                <div class="logo">ЖБИ</div>
+                <div class="company-name">
+                    <h1>ООО «ТехноСтрой»</h1>
+                    <p>Завод железобетонных изделий №172</p>
+                </div>
+            </div>
+            <div class="mobile-controls">
+                <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+                <a href="#" class="lk-btn" onclick="openModal(); return false;">👤 Личный кабинет</a>
+                <button class="burger" id="burgerBtn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="price.html">Прайс-лист</a></li>
+                <li><a href="catalog.html">Каталог товаров</a></li>
+                <li><a href="about.html">О фирме</a></li>
+                <li><a href="office.html">Офис</a></li>
+                <li><a href="partners.html">Партнёры</a></li>
+                <li><a href="jobs.html">Вакансии</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">Каталог железобетонных изделий</h1>
+        
+        <div class="catalog-grid">
+            <div class="product-card">
+                <img src="img/plity.png" alt="Плита перекрытия">
+                <h3>Плита перекрытия ПК 60.15-8</h3>
+                <p>Пустотная, длина 6000мм, ширина 1500мм, высота 220мм, бетон В25</p>
+                <p class="price">12 500 ₽/шт</p>
+                <a href="index.html#contacts" class="btn">Запросить</a>
+            </div>
+            <div class="product-card">
+                <img src="img/bloki.png" alt="Фундаментный блок">
+                <h3>Фундаментный блок ФБС 24.4.6</h3>
+                <p>Стеновой, длина 2400мм, ширина 400мм, высота 600мм, бетон В15</p>
+                <p class="price">4 800 ₽/шт</p>
+                <a href="index.html#contacts" class="btn">Запросить</a>
+            </div>
+            <div class="product-card">
+                <img src="img/kolodec.png" alt="Кольцо колодца">
+                <h3>Кольцо колодца КС-20-9</h3>
+                <p>Диаметр 2000мм, высота 900мм, стеновое, бетон В25</p>
+                <p class="price">5 200 ₽/шт</p>
+                <a href="index.html#contacts" class="btn">Запросить</a>
+            </div>
+            <div class="product-card">
+                <img src="img/svai.png" alt="Свая">
+                <h3>Свая С 100.30-6</h3>
+                <p>Длина 10000мм, сечение 300х300мм, бетон В25, арматура А500С</p>
+                <p class="price">8 700 ₽/шт</p>
+                <a href="index.html#contacts" class="btn">Запросить</a>
+            </div>
+            <div class="product-card">
+                <img src="img/peremuchka.png" alt="Перемычка">
+                <h3>Перемычка ПБ 25-4</h3>
+                <p>Брусковая, длина 2500мм, ширина 250мм, высота 250мм</p>
+                <p class="price">1 850 ₽/шт</p>
+                <a href="index.html#contacts" class="btn">Запросить</a>
+            </div>
+            <div class="product-card">
+                <img src="img/mapw.png" alt="Лестничный марш">
+                <h3>Лестничный марш ЛМ 30.12.15-5</h3>
+                <p>Длина 3000мм, ширина 1200мм, высота 1500мм, бетон В25</p>
+                <p class="price">15 400 ₽/шт</p>
+                <a href="index.html#contacts" class="btn">Запросить</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><h4>ООО «ТехноСтрой»</h4><p>ЖБИ от производителя с 1998 года.</p></div>
+            <div><h4>Контакты</h4><p>+7 (495) 123-45-67<br>info@tehnostroy.ru<br>г. Ликино-Дулево, ул. Заводская, 1</p></div>
+            <div><h4>Разделы</h4><p><a href="price.html">Прайс-лист</a><br><a href="catalog.html">Каталог</a><br><a href="jobs.html">Вакансии</a></p></div>
+        </div>
+        <div class="container copyright">© 2026 ООО «ТехноСтрой». Все права защищены.</div>
+    </footer>
+
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Личный кабинет</h3>
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-tabs">
+                    <button class="modal-tab active" onclick="switchTab('login')">Вход</button>
+                    <button class="modal-tab" onclick="switchTab('register')">Регистрация</button>
+                </div>
+                <div id="loginPane" class="modal-tab-pane active">
+                    <form action="cabinet/index.html">
+                        <div class="form-group"><label>E-mail</label><input type="email" placeholder="example@mail.ru" required></div>
+                        <div class="form-group"><label>Пароль</label><input type="password" placeholder="••••••••" required></div>
+                        <div style="margin-bottom: 20px;"><a href="#" style="color:#e0a800;">Забыли пароль?</a></div>
+                        <button type="submit" class="btn" style="width:100%;">Войти</button>
+                    </form>
+                </div>
+                <div id="registerPane" class="modal-tab-pane">
+                    <form action="cabinet/index.html">
+                        <div class="form-group"><label>Тип аккаунта</label><select><option>Физическое лицо</option><option>Юридическое лицо</option></select></div>
+                        <div class="form-group"><label>E-mail</label><input type="email" placeholder="example@mail.ru" required></div>
+                        <div class="form-group"><label>Пароль</label><input type="password" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Подтверждение пароля</label><input type="password" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Телефон</label><input type="tel" placeholder="+7 (___) ___-__-__" required></div>
+                        <div class="form-group"><label><input type="checkbox" required> Согласен на обработку данных</label></div>
+                        <button type="submit" class="btn" style="width:100%;">Зарегистрироваться</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.querySelector('.nav');
+        const overlay = document.querySelector('.overlay');
+
+        function toggleMenu() {
+            burger.classList.toggle('active');
+            nav.classList.toggle('open');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = nav.classList.contains('open') ? 'hidden' : '';
+        }
+
+        function closeMenu() {
+            burger.classList.remove('active');
+            nav.classList.remove('open');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        if (burger) burger.addEventListener('click', toggleMenu);
+        if (overlay) overlay.addEventListener('click', closeMenu);
+        document.querySelectorAll('.nav-menu a').forEach(link => link.addEventListener('click', closeMenu));
+
+        function openModal() { document.getElementById('authModal').style.display = 'flex'; }
+        function closeModal() { document.getElementById('authModal').style.display = 'none'; }
+        function switchTab(tab) {
+            const loginPane = document.getElementById('loginPane');
+            const registerPane = document.getElementById('registerPane');
+            const tabs = document.querySelectorAll('.modal-tab');
+            if (tab === 'login') {
+                loginPane.classList.add('active');
+                registerPane.classList.remove('active');
+                tabs[0].classList.add('active');
+                tabs[1].classList.remove('active');
+            } else {
+                loginPane.classList.remove('active');
+                registerPane.classList.add('active');
+                tabs[0].classList.remove('active');
+                tabs[1].classList.add('active');
+            }
+        }
+        window.onclick = function(event) { if (event.target === document.getElementById('authModal')) closeModal(); }
+    </script>
+</body>
+</html>

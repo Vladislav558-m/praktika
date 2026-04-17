@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подача рекламаций - Личный кабинет</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/cabinet.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area"><div class="logo">ЖБИ</div><div class="company-name"><h1>ООО «ТехноСтрой»</h1><p>Завод ЖБИ №172</p></div></div>
+            <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+        </div>
+    </header>
+
+    <div class="container cabinet-wrapper">
+        <aside class="cabinet-sidebar">
+            <div class="cabinet-sidebar-header"><div style="font-size:40px;">👤</div><div class="user-name">Иван Иванов</div><div class="user-company">ООО «СтройИнвест»</div></div>
+            <ul class="cabinet-menu">
+                <li><a href="index.html">🏠 Главная</a></li>
+                <li><a href="orders.html">📦 Мои заказы</a></li>
+                <li><a href="profile.html">👤 Мои данные</a></li>
+                <li><a href="documents.html">📄 Документы</a></li>
+                <li class="active"><a href="claims.html">⚠️ Подача рекламаций</a></li>
+                <li><a href="messages.html">💬 Сообщения</a></li>
+                <li><a href="login.html">🚪 Выйти</a></li>
+            </ul>
+        </aside>
+
+        <main class="cabinet-content">
+            <h1 class="cabinet-title">Подача рекламации</h1>
+            
+            <div class="card" style="margin-bottom: 30px;">
+                <h3>📝 Форма подачи рекламации</h3>
+                <form id="claim-form" onsubmit="event.preventDefault(); submitClaim();">
+                    <div class="form-group"><label>Номер заказа *</label><input type="text" id="claim-order" placeholder="Например: ЗАЗ-001234" required></div>
+                    <div class="form-group"><label>Наименование ЖБИ-изделия *</label><input type="text" id="claim-product" placeholder="Например: Плита ПК 60.15-8" required></div>
+                    <div class="form-group"><label>Тип дефекта</label><select id="claim-defect"><option>Трещины</option><option>Сколы</option><option>Отклонение размеров</option><option>Расслоение бетона</option><option>Несоответствие марке бетона</option><option>Недокомплект</option><option>Повреждение при доставке</option><option>Другое</option></select></div>
+                    <div class="form-group"><label>Описание претензии *</label><textarea id="claim-desc" rows="4" placeholder="Подробно опишите проблему..." required></textarea></div>
+                    <div class="form-group"><label>Требование клиента</label><select id="claim-requirement"><option>Замена продукции</option><option>Допоставка недостающих изделий</option><option>Возврат денежных средств</option><option>Соразмерное уменьшение цены</option><option>Другое</option></select></div>
+                    <button type="submit" class="btn">Отправить рекламацию</button>
+                </form>
+            </div>
+            
+            <h3>📋 История рекламаций</h3>
+            <div id="claims-list"></div>
+        </main>
+    </div>
+
+    <footer class="footer"><div class="container footer-grid"><div><h4>ООО «ТехноСтрой»</h4><p>ЖБИ от производителя с 1998 года.</p></div><div><h4>Контакты</h4><p>+7 (495) 123-45-67<br>info@tehnostroy.ru</p></div></div><div class="container copyright">© 2026 ООО «ТехноСтрой»</div></footer>
+
+    <script src="js/cabinet.js"></script>
+    <script>loadClaims();</script>
+</body>
+</html>

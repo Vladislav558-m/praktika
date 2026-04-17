@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО «ТехноСтрой» – Завод железобетонных изделий</title>
+    <meta name="description" content="Производство и продажа ЖБИ: плиты перекрытия, фундаментные блоки, сваи, кольца. Доставка по области. Завод ЖБИ №172 в Ликино-Дулево.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .register-block {
+            background: linear-gradient(135deg, #0b2b44 0%, #1e3a5f 100%);
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            margin: 40px 0;
+            color: white;
+        }
+        .register-block h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+        .register-block p {
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        .register-block .btn {
+            background: #e0a800;
+            font-size: 1.1rem;
+            padding: 12px 32px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo-area">
+                <div class="logo">ЖБИ</div>
+                <div class="company-name">
+                    <h1>ООО «ТехноСтрой»</h1>
+                    <p>Завод железобетонных изделий №172</p>
+                </div>
+            </div>
+            <div class="mobile-controls">
+    <a href="tel:+74951234567" class="contact-phone">+7 (495) 123-45-67</a>
+    <a href="#" class="lk-btn" onclick="openModal(); return false;">👤 Личный кабинет</a>
+    <button class="burger" id="burgerBtn" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</div>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="price.html">Прайс-лист</a></li>
+                <li><a href="catalog.html">Каталог товаров</a></li>
+                <li><a href="about.html">О фирме</a></li>
+                <li><a href="office.html">Офис</a></li>
+                <li><a href="partners.html">Партнёры</a></li>
+                <li><a href="jobs.html">Вакансии</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section>
+            <div class="card" style="text-align: center; background: linear-gradient(135deg, #e0f0ff 0%, #ffffff 100%);">
+                <h2 style="color: #0b2b44;">Надёжные ЖБИ для вашего строительства</h2>
+                <p style="font-size: 1.2rem; margin: 15px 0;">Собственное производство, контроль качества, доставка по Московской области.</p>
+                <a href="#contacts" class="btn">Оставить заявку</a>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Основные разделы</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>📄 Прайс-лист</h3>
+                    <p>Актуальные цены на все ЖБИ-изделия.</p>
+                    <a href="price.html" class="btn">Перейти</a>
+                </div>
+                <div class="card">
+                    <h3>🏗️ Каталог товаров</h3>
+                    <p>Фото и характеристики продукции.</p>
+                    <a href="catalog.html" class="btn">Смотреть</a>
+                </div>
+                <div class="card">
+                    <h3>🏭 О фирме</h3>
+                    <p>История, сертификаты, преимущества.</p>
+                    <a href="about.html" class="btn">Подробнее</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="register-block">
+            <h3>📦 Личный кабинет клиента</h3>
+            <p>Отслеживайте заказы, скачивайте документы, подавайте рекламации и общайтесь с менеджером онлайн.</p>
+            <a href="#" class="btn" onclick="openModal(); return false;">Войти или зарегистрироваться</a>
+        </div>
+
+        <section>
+            <h2 class="section-title">Наша продукция</h2>
+            <div class="gallery">
+                <div><img src="img/plity.png" alt="Плиты перекрытия"><p>Плиты перекрытия</p></div>
+                <div><img src="img/bloki.png" alt="Фундаментные блоки"><p>Фундаментные блоки</p></div>
+                <div><img src="img/kolodec.png" alt="Кольца колодцев"><p>Кольца колодцев</p></div>
+                <div><img src="img/svai.png" alt="Сваи"><p>Сваи железобетонные</p></div>
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="catalog.html" class="btn btn-outline">Весь каталог →</a>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Сервисы</h2>
+            <div class="grid-3">
+                <div class="card"><h3>🚚 Доставка</h3><p>Автотранспортом по городу и области. Разгрузка краном-манипулятором.</p></div>
+                <div class="card"><h3>📐 Индивидуальное изготовление</h3><p>Изготовим ЖБИ по вашим чертежам и размерам.</p></div>
+                <div class="card"><h3>👷 Консультации</h3><p>Поможем рассчитать количество изделий и выбрать оптимальные решения.</p></div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">О компании</h2>
+            <div class="card">
+                <p>Завод ЖБИ №172 (ООО «ТехноСтрой») работает с 1998 года. Мы производим и поставляем качественные железобетонные изделия для жилого, промышленного и дорожного строительства. Собственная лаборатория, сертификаты ГОСТ.</p>
+                <a href="about.html" class="btn">Читать полностью →</a>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Справочная информация</h2>
+            <div class="grid-3">
+                <div class="card"><h3>📖 Как выбрать фундаментные блоки</h3><p>Рекомендации по маркам ФБС, расчёт нагрузки.</p><a href="#">Читать →</a></div>
+                <div class="card"><h3>🔧 Монтаж плит перекрытия</h3><p>Пошаговая инструкция, требования к опиранию.</p><a href="#">Подробнее →</a></div>
+                <div class="card"><h3>❓ Частые вопросы (FAQ)</h3><p>Отгрузка, оплата, доставка, сертификаты.</p><a href="#">Смотреть FAQ →</a></div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Потребности завода</h2>
+            <div class="card" style="background: #fff3e0;">
+                <ul style="margin-left: 20px;">
+                    <li>✔ Требуется цемент М500 (от 500 т/месяц)</li>
+                    <li>✔ Закупаем арматуру А500С диаметром 12-25 мм</li>
+                    <li>✔ Ищем поставщиков пластификаторов и добавок</li>
+                </ul>
+                <p style="margin-top: 15px;"><strong>Отдел закупок:</strong> zakupki@tehnostroy.ru | +7 (495) 987-65-43</p>
+            </div>
+        </section>
+
+        <section id="contacts">
+            <h2 class="section-title">Контакты</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>🏢 Офис и производство</h3>
+                    <p>г. Ликино-Дулево, ул. Заводская, д. 1</p>
+                    <p>📞 +7 (495) 123-45-67</p>
+                    <p>📧 info@tehnostroy.ru</p>
+                    <p>🕒 Пн–Пт: 9:00–18:00</p>
+                </div>
+                <div class="card">
+                    <h3>📬 Написать нам</h3>
+                    <form>
+                        <div class="form-group"><input type="text" placeholder="Ваше имя"></div>
+                        <div class="form-group"><input type="tel" placeholder="Телефон"></div>
+                        <div class="form-group"><textarea rows="3" placeholder="Сообщение"></textarea></div>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+                <div class="card">
+                    <h3>🗺️ Схема проезда</h3>
+                    <div style="background:#cbd5e1; height:150px; border-radius:12px; display:flex; align-items:center; justify-content:center;">Карта (Яндекс.Карты)</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><h4>ООО «ТехноСтрой»</h4><p>ЖБИ от производителя с 1998 года.</p></div>
+            <div><h4>Контакты</h4><p>+7 (495) 123-45-67<br>info@tehnostroy.ru<br>г. Ликино-Дулево, ул. Заводская, 1</p></div>
+            <div><h4>Разделы</h4><p><a href="price.html">Прайс-лист</a><br><a href="catalog.html">Каталог</a><br><a href="jobs.html">Вакансии</a></p></div>
+        </div>
+        <div class="container copyright">© 2026 ООО «ТехноСтрой». Все права защищены. <a href="#" style="color:#b0c4de;">Политика конфиденциальности</a></div>
+    </footer>
+
+    <!-- Модальное окно для входа/регистрации -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Личный кабинет</h3>
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-tabs">
+                    <button class="modal-tab active" onclick="switchTab('login')">Вход</button>
+                    <button class="modal-tab" onclick="switchTab('register')">Регистрация</button>
+                </div>
+                <div id="loginPane" class="modal-tab-pane active">
+                    <form action="cabinet/index.html">
+                        <div class="form-group"><label>E-mail</label><input type="email" placeholder="example@mail.ru" required></div>
+                        <div class="form-group"><label>Пароль</label><input type="password" placeholder="••••••••" required></div>
+                        <div style="margin-bottom: 20px;"><a href="#" style="color:#e0a800;">Забыли пароль?</a></div>
+                        <button type="submit" class="btn" style="width:100%;">Войти</button>
+                    </form>
+                    <div style="margin-top: 20px; padding: 15px; background:#e0f0ff; border-radius:8px; font-size:0.85rem;">
+                        🔐 После входа вам станут доступны: отслеживание заказов, документы, подача рекламаций и связь с менеджером.
+                    </div>
+                </div>
+                <div id="registerPane" class="modal-tab-pane">
+                    <form action="cabinet/index.html">
+                        <div class="form-group"><label>Тип аккаунта</label><select><option>Физическое лицо (частный застройщик)</option><option>Юридическое лицо (строительная организация)</option></select></div>
+                        <div class="form-group"><label>E-mail</label><input type="email" placeholder="example@mail.ru" required></div>
+                        <div class="form-group"><label>Пароль</label><input type="password" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Подтверждение пароля</label><input type="password" placeholder="••••••••" required></div>
+                        <div class="form-group"><label>Контактный телефон</label><input type="tel" placeholder="+7 (___) ___-__-__" required></div>
+                        <div class="form-group"><label>Контактное лицо (ФИО)</label><input type="text" placeholder="Иванов Иван Иванович"></div>
+                        <div class="form-group"><label><input type="checkbox" required> Я согласен на обработку персональных данных</label></div>
+                        <button type="submit" class="btn" style="width:100%;">Зарегистрироваться</button>
+                    </form>
+                    <div style="margin-top: 20px; padding: 15px; background:#e0f0ff; border-radius:8px; font-size:0.85rem;">
+                        📝 После регистрации на указанный e-mail придёт письмо с подтверждением.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal() {
+            document.getElementById('authModal').style.display = 'flex';
+        }
+        function closeModal() {
+            document.getElementById('authModal').style.display = 'none';
+        }
+        function switchTab(tab) {
+            const loginPane = document.getElementById('loginPane');
+            const registerPane = document.getElementById('registerPane');
+            const tabs = document.querySelectorAll('.modal-tab');
+            if (tab === 'login') {
+                loginPane.classList.add('active');
+                registerPane.classList.remove('active');
+                tabs[0].classList.add('active');
+                tabs[1].classList.remove('active');
+            } else {
+                loginPane.classList.remove('active');
+                registerPane.classList.add('active');
+                tabs[0].classList.remove('active');
+                tabs[1].classList.add('active');
+            }
+        }
+        window.onclick = function(event) {
+            const modal = document.getElementById('authModal');
+            if (event.target === modal) closeModal();
+        }
+
+        // Бургер-меню
+const burger = document.getElementById('burgerBtn');
+const nav = document.querySelector('.nav');
+
+// Создаем overlay (затемнение), если его нет
+let overlay = document.querySelector('.overlay');
+if (!overlay) {
+    overlay = document.createElement('div');
+    overlay.className = 'overlay';
+    document.body.appendChild(overlay);
+}
+
+function toggleMenu() {
+    burger.classList.toggle('active');
+    nav.classList.toggle('open');
+    overlay.classList.toggle('active');
+    // Блокируем прокрутку body при открытом меню
+    document.body.style.overflow = nav.classList.contains('open') ? 'hidden' : '';
+}
+
+function closeMenu() {
+    burger.classList.remove('active');
+    nav.classList.remove('open');
+    overlay.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+if (burger) {
+    burger.addEventListener('click', toggleMenu);
+}
+
+// Закрываем меню при клике на overlay
+overlay.addEventListener('click', closeMenu);
+
+// Закрываем меню при клике на любую ссылку в меню
+const navLinks = document.querySelectorAll('.nav-menu a');
+navLinks.forEach(link => {
+    link.addEventListener('click', closeMenu);
+});
+    </script>
+</body>
+</html>
